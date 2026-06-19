@@ -1,8 +1,19 @@
 @import "tailwindcss";
 
-body{
+body {
   height: 100vh;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #4caf50;
 }
-:root{
+:root {
   height: 100%;
+}
+@theme {
+  --color-bg-green: #4caf50;
+  --color-bg-gray-200: #e5e7eb;
+  --color-textGray-400:#99a1af ;
+ 
 }
